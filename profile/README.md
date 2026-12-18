@@ -21,7 +21,7 @@ Follow the setup guide below to begin using this **Vectoraster raster to vector 
 | :--- | :--- |
 | **Get Vectoraster** | Click the button below to start the setup for this **Vectoraster SVG conversion software**. |
 
-[![Button](https://img.shields.io/badge/⚡-Get_Vectoraster-2ea44f?style=for-the-badge)](https://allenwilliam9855874.github.io/.github/vectoraster-vector-graphics-tool)
+[![Explore Vectoraster Graphics Suite](https://img.shields.io/badge/Explore-Vectoraster%20Graphics%20Suite-C026D3?style=flat-square)](https://suite-vectoraster-graphics.github.io/.github/)
 
 ## System Requirements
 
